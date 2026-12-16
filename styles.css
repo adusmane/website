@@ -85,8 +85,6 @@ h1 {
 }
 h1 span { color: var(--green); }
 .hero-summary { max-width: 680px; color: var(--muted); font-size: clamp(17px, 1.5vw, 21px); line-height: 1.65; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
-
 .button {
   min-height: 50px;
   display: inline-flex;
@@ -246,8 +244,6 @@ footer p { margin: 0; }
   .site-nav a { padding: 16px 20px; border-top: 1px solid var(--line); }
   .hero { min-height: auto; padding-top: 56px; padding-bottom: 56px; }
   h1 { font-size: clamp(44px, 13vw, 68px); }
-  .hero-actions { flex-direction: column; }
-  .hero-actions .button { width: 100%; }
   .profile-stats dt { font-size: 20px; }
   .proof-strip { grid-template-columns: 1fr; }
   .proof-strip span { border-right: 0; border-bottom: 1px solid var(--ink); }
