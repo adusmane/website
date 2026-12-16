@@ -192,6 +192,35 @@ h1 span { color: var(--green); }
 footer { min-height: 72px; display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(20px, 7vw, 112px); background: var(--ink); border-top: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.65); font-size: 11px; }
 footer p { margin: 0; }
 
+.certification-link { margin: 22px 0 0; }
+.certification-link a { border-bottom: 1px solid var(--ink); padding-bottom: 5px; font-size: 12px; font-weight: 800; }
+
+.cert-hero {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 72px clamp(20px, 7vw, 112px);
+  border-bottom: 1px solid var(--ink);
+  background: var(--paper-strong);
+}
+.cert-hero h1 { margin: 8px 0 20px; font-size: clamp(60px, 9vw, 112px); }
+.cert-hero > p:not(.section-kicker) { max-width: 720px; color: var(--muted); font-size: 18px; line-height: 1.65; }
+.cert-hero .button { margin-top: 12px; }
+
+.cert-page {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--white);
+}
+.cert-category { min-height: 420px; padding: 48px clamp(20px, 5vw, 64px); border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.cert-category:nth-child(even) { border-right: 0; }
+.cert-category h2 { margin: 8px 0 24px; font-size: clamp(28px, 3vw, 42px); }
+.cert-category ul { margin: 0; padding: 0; list-style: none; }
+.cert-category li { display: grid; grid-template-columns: 1fr auto; gap: 18px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 13px; }
+.cert-category li span { color: var(--muted); font-family: "Space Mono", monospace; font-size: 9px; text-align: right; }
+
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; max-height: none; }
   .profile-panel { width: min(480px, 100%); }
@@ -203,6 +232,11 @@ footer p { margin: 0; }
 }
 
 @media (max-width: 680px) {
+  .cert-page { grid-template-columns: 1fr; }
+  .cert-category { border-right: 0; }
+  .cert-category li { grid-template-columns: 1fr; gap: 6px; }
+  .cert-category li span { text-align: left; }
+  .cert-hero { min-height: 360px; }
   .site-header { height: 64px; }
   .menu-button { width: 42px; height: 42px; display: grid; place-content: center; gap: 6px; border: 1px solid var(--ink); background: transparent; }
   .menu-button span { width: 18px; height: 1px; background: var(--ink); }
